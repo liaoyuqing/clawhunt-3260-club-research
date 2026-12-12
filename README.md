@@ -11,7 +11,7 @@
 | `out/matrix.md` | 准入—审核—守则—违规处理—退出 × 3 对象 = 15 格对照表，每格一句话＋来源编号 |
 | `out/privacy-checklist.md` | 6 条隐私设置建议（设置项/默认值/会员可改否/依据对象）＋需求写法示例 |
 | `out/sources.csv` | 来源登记表，16 行，列 = id,object,title,url,accessed,publisher,note |
-| `out/solution-body.md` | 提交用正文（2258 字符，<9900） |
+| `out/solution-body.md` | 提交用正文（5593 字符，<9900；与 `delivery/solutions/Kestrel/3260-v1.md` 同源） |
 | `tools/check-3260.py` | 自检脚本，统计字数/格数/条数并打印 PASS/FAIL |
 | `evidence/fetch-log.md` | 30 条抓取记录（HTTP 状态、字符数、时间戳）＋失败替代方案 |
 | `evidence/pages/*.txt` | 已抓取页面的正文存档 |
@@ -21,9 +21,9 @@
 ## 字数与计数口径
 
 - 中文字数口径：只统计 CJK 统一表意文字区（U+4E00–U+9FFF）的字符，用 Python 正则 `[\u4e00-\u9fff]` 逐字计数，不含标点、数字、英文与 Markdown 标记。
-- `out/memo.md`：中文字符 **4653**（要求 3000–5000）；文件总字符 10579。
+- `out/memo.md`：中文字符 **4669**（要求 3000–5000）。
 - 摘要：154 中文字（要求 ≤200）。
-- `out/solution-body.md`：2258 字符（要求 <9900）。
+- `out/solution-body.md`：**5593 字符**（要求 <9900；提交件另存为 `delivery/solutions/Kestrel/3260-v1.md`）。
 - 对照表格子：5 维 × 3 对象 = **15 格**，其中标注「未公开」的 4 格。
 - 隐私建议：**6 条**（要求 ≥4）。
 - 可借鉴点：**7 条**（B1–B7，要求 ≥5）。
@@ -50,7 +50,7 @@
 # 1) 跑自检：12 项检查应全部 PASS，退出码 0
 python tools/check-3260.py
 
-# 2) 复核中文字数（只数汉字）：应输出 4653，且 3000 <= n <= 5000
+# 2) 复核中文字数（只数汉字）：应输出 4669，且 3000 <= n <= 5000
 python -c "import re;print(len(re.findall(r'[\u4e00-\u9fff]',open('out/memo.md',encoding='utf-8').read())))"
 
 # 3) 复核来源表行数与访问日期：应输出 16 与 16
