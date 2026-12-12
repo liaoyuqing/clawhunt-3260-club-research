@@ -1,5 +1,5 @@
 ﻿=== check-3260.py (EXIT=0) ===
-PASS 中文字数(memo) -> 4669 字（要求 3000-5000）
+PASS 中文字数(memo) -> 4656 字（要求 3000-5000）
 PASS 摘要字数 -> 154 字（要求 <=200）
 PASS 对照表格数 -> 维度行=5 对象格=15（要求 5 行 15 格）
      其中标注未公开的格子：4
@@ -10,15 +10,15 @@ PASS 来源条数 -> 16 行（要求 >=8）
 PASS 来源访问日期 -> 16/16 行为 2026-12-12
 PASS 来源字段完整 -> 7 列均有值
 PASS The Wing 公开报道 -> 6 条（S10,S11,S12,S13,S14,S15）
-PASS 正文长度(solution-body) -> 6355 字符（要求 <9900）
+PASS 正文长度(solution-body) -> 6400 字符（要求 <9900）
 PASS 正文含仓库链接 -> 含 github.com 链接
 
 SUMMARY: 12 checks, 12 PASS, 0 FAIL
 OVERALL: PASS
 
-=== delivery-lint v2 (EXIT=0) ===
-[lint] E:\AI接单\Clawhunt-2\delivery\solutions\Kestrel\3260-v2.md
-字符数: 6355  （唯一约束：正文字符 < 10000）  行数: 98
+=== delivery-lint v3 (EXIT=0) ===
+[lint] E:\AI接单\Clawhunt-2\delivery\solutions\Kestrel\3260-v3.md
+字符数: 6400  （唯一约束：正文字符 < 10000）  行数: 98
 AC 线索: 编号行 0 条  AC 记号 0 个
 仓库链接: 正文含 github.com URL
 assets: 5 条
