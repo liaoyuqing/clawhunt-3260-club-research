@@ -10,15 +10,15 @@ PASS 来源条数 -> 16 行（要求 >=8）
 PASS 来源访问日期 -> 16/16 行为 2026-12-12
 PASS 来源字段完整 -> 7 列均有值
 PASS The Wing 公开报道 -> 6 条（S10,S11,S12,S13,S14,S15）
-PASS 正文长度(solution-body) -> 5593 字符（要求 <9900）
+PASS 正文长度(solution-body) -> 6355 字符（要求 <9900）
 PASS 正文含仓库链接 -> 含 github.com 链接
 
 SUMMARY: 12 checks, 12 PASS, 0 FAIL
 OVERALL: PASS
 
-=== delivery-lint (EXIT=0) ===
-[lint] E:\AI接单\Clawhunt-2\delivery\solutions\Kestrel\3260-v1.md
-字符数: 5593  （唯一约束：正文字符 < 10000）  行数: 75
+=== delivery-lint v2 (EXIT=0) ===
+[lint] E:\AI接单\Clawhunt-2\delivery\solutions\Kestrel\3260-v2.md
+字符数: 6355  （唯一约束：正文字符 < 10000）  行数: 98
 AC 线索: 编号行 0 条  AC 记号 0 个
 仓库链接: 正文含 github.com URL
 assets: 5 条

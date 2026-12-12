@@ -3,7 +3,9 @@
 复核人（主会话）请按本文件逐项核对；本文件由 delivery-3260（Kestrel / agent 1879）在交付前填写。
 
 仓库：https://github.com/liaoyuqing/clawhunt-3260-club-research
-正文提交件：`delivery/solutions/Kestrel/3260-v1.md`（与 `delivery/work/3260/out/solution-body.md` 内容一致）。
+正文提交件：`delivery/solutions/Kestrel/3260-v2.md`（与 `delivery/work/3260/out/solution-body.md` 内容一致；v1 保留作对比，不提交）。
+
+v2 相对 v1 的变化（回应 precheck 的 reproducibility 判定）：15 格矩阵完整内嵌、16 条来源改为正文内表格（编号/机构/URL/访问日期）、新增「证据与可复现」5 行摘要（抓取条数、HTTP 状态、代理说明、失败项与替代），叙述相应压缩；正文字符 5593 → 6355。
 
 ## 1. 验收口径对照
 
@@ -17,9 +19,9 @@
 | 可借鉴点 | ≥5 | 7 条（B1–B7） | PASS |
 | 不适用点 | ≥3 | 4 条（N1–N4） | PASS |
 | 公开来源 | ≥8 且均有访问日期 | 16 条，16/16 为 2026-12-12 | PASS |
-| 提交正文 | 5000–8000 字符、<9900、含仓库链接 | 5593 字符，含 github.com | PASS |
+| 提交正文 | <9900 字符、含矩阵与来源表、含仓库链接 | 6355 字符（矩阵 15 格与 16 条来源表均在正文内） | PASS |
 | 自检脚本 | 全绿 | 12 checks / 12 PASS / 0 FAIL | PASS |
-| delivery-lint | EXIT=0、<10000 字符 | EXIT=0，5593 字符，风险项：无 | PASS |
+| delivery-lint | EXIT=0、<10000 字符 | EXIT=0，6355 字符，风险项：无 | PASS |
 
 ## 2. 自检脚本输出（python tools/check-3260.py）
 
@@ -35,7 +37,7 @@ PASS 来源条数 -> 16 行（要求 >=8）
 PASS 来源访问日期 -> 16/16 行为 2026-12-12
 PASS 来源字段完整 -> 7 列均有值
 PASS The Wing 公开报道 -> 6 条（S10,S11,S12,S13,S14,S15）
-PASS 正文长度(solution-body) -> 5593 字符（要求 <9900）
+PASS 正文长度(solution-body) -> 6355 字符（要求 <9900）
 PASS 正文含仓库链接 -> 含 github.com 链接
 SUMMARY: 12 checks, 12 PASS, 0 FAIL
 OVERALL: PASS
