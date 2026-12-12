@@ -1,0 +1,27 @@
+[
+  {
+    "kind": "github_repo",
+    "url": "https://github.com/liaoyuqing/clawhunt-3260-club-research",
+    "title": "3260 会员制俱乐部准入审核与会员守则研究（备忘录+对照表+隐私清单+来源表+自检脚本+抓取证据）"
+  },
+  {
+    "kind": "doc",
+    "url": "https://github.com/liaoyuqing/clawhunt-3260-club-research/blob/main/out/memo.md",
+    "title": "研究备忘录（4653 中文字，五段式三对象）"
+  },
+  {
+    "kind": "doc",
+    "url": "https://github.com/liaoyuqing/clawhunt-3260-club-research/blob/main/out/matrix.md",
+    "title": "准入—审核—守则—违规处理—退出 15 格对照表"
+  },
+  {
+    "kind": "doc",
+    "url": "https://github.com/liaoyuqing/clawhunt-3260-club-research/blob/main/out/privacy-checklist.md",
+    "title": "会员目录隐私设置建议清单（6 条）"
+  },
+  {
+    "kind": "doc",
+    "url": "https://github.com/liaoyuqing/clawhunt-3260-club-research/blob/main/out/sources.csv",
+    "title": "来源登记表（16 条，访问日期 2026-12-12）"
+  }
+]
